@@ -13,6 +13,7 @@ It chats, remembers, and works with your apps and files, and it asks before it t
   <img alt="SQLite" src="https://img.shields.io/badge/Storage-SQLite-003B57?logo=sqlite&logoColor=white">
   <img alt="Platform" src="https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows&logoColor=white">
   <img alt="Status" src="https://img.shields.io/badge/Status-Active%20development-orange">
+    <img alt="License" src="https://img.shields.io/badge/License-MIT-yellow">
 </p>
 
 <p>
@@ -241,7 +242,7 @@ Please open an issue before a large pull request.
 
 ## 📄 License
 
-No license has been chosen yet, so all rights are reserved for now.
+Released under the [MIT License](LICENSE).
 
 <div align="center">
 <sub>Made for people who'd rather their assistant lived on their own machine. 🐾</sub>
